@@ -3,6 +3,7 @@ import Image from "next/image";
 import Reveal from "@/components/ui/Reveal";
 import TextLink from "@/components/ui/TextLink";
 import PageHeader from "@/components/layout/PageHeader";
+import { photo } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "About — Meridian",
@@ -56,7 +57,7 @@ export default function AboutPage() {
         title="Quiet representation for exceptional homes"
         description="Founded in New York. Licensed in twelve states. We advise owners and buyers of significant residential property — without the noise of mass-market real estate."
         image={{
-          src: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=2400&q=85",
+          src: photo("exteriorClassic", 2400),
           alt: "Classic residential architecture with mature landscaping",
         }}
       />
@@ -83,7 +84,7 @@ export default function AboutPage() {
           <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-gutter">
             <Reveal className="editorial-image relative aspect-[4/5] lg:col-span-5">
               <Image
-                src="https://images.unsplash.com/photo-1600047509807-ba8f88d28fc1?w=1200&q=85"
+                src={photo("livingAlt", 1200)}
                 alt="Interior detail with natural wood and soft daylight"
                 fill
                 className="object-cover"

@@ -3,6 +3,7 @@ import Image from "next/image";
 import PageHeader from "@/components/layout/PageHeader";
 import Reveal from "@/components/ui/Reveal";
 import TextLink from "@/components/ui/TextLink";
+import { photo } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Sell — Meridian",
@@ -36,7 +37,7 @@ export default function SellPage() {
         title="When the architecture speaks for itself"
         description="We advise owners of significant residential property on timing, positioning, and buyer outreach — without the noise of mass-market marketing."
         image={{
-          src: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=2400&q=85",
+          src: photo("garden", 2400),
           alt: "Residential property with mature landscape at golden hour",
         }}
       />
@@ -90,7 +91,7 @@ export default function SellPage() {
           <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-gutter">
             <Reveal className="relative aspect-[16/10] lg:col-span-7">
               <Image
-                src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=1600&q=85"
+                src={photo("kitchen", 1600)}
                 alt="Kitchen detail with natural stone and warm light"
                 fill
                 className="object-cover"

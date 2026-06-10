@@ -1,3 +1,5 @@
+import { photo } from "@/lib/images";
+
 export type PropertyStory = {
   title: string;
   body: string;
@@ -34,62 +36,62 @@ export const flagship: Property = {
   images: [
     {
       room: "Exterior",
-      src: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1800&q=85",
+      src: photo("exteriorGlass"),
       alt: "Oceanfront residence with floor-to-ceiling glass overlooking the Pacific",
     },
     {
       room: "Approach",
-      src: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1800&q=85",
+      src: photo("exteriorClassic"),
       alt: "Driveway and cedar-clad façade at dusk",
     },
     {
       room: "Living Room",
-      src: "https://images.unsplash.com/photo-1600210492486-724fe641c679?w=1800&q=85",
+      src: photo("living"),
       alt: "Open living room with Pacific views and neutral furnishings",
     },
     {
       room: "Kitchen",
-      src: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1800&q=85",
+      src: photo("kitchen"),
       alt: "Kitchen with stone countertops and warm wood cabinetry",
     },
     {
       room: "Dining",
-      src: "https://images.unsplash.com/photo-1600573472591-ee6981f860e6?w=1800&q=85",
+      src: photo("dining"),
       alt: "Dining area with oak table and glass wall to the coast",
     },
     {
       room: "Primary Suite",
-      src: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1800&q=85",
+      src: photo("bedroom"),
       alt: "Primary bedroom with panoramic coastal views",
     },
     {
       room: "Primary Bath",
-      src: "https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=1800&q=85",
+      src: photo("bathroom"),
       alt: "Primary bath with freestanding tub and stone surfaces",
     },
     {
       room: "Guest Suite",
-      src: "https://images.unsplash.com/photo-1600210492493-0946911123ea?w=1800&q=85",
+      src: photo("livingAlt"),
       alt: "Guest bedroom with garden outlook and linen bedding",
     },
     {
       room: "Terrace",
-      src: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1800&q=85",
+      src: photo("terrace"),
       alt: "Limestone terrace with infinity pool aligned to the horizon",
     },
     {
       room: "Pool",
-      src: "https://images.unsplash.com/photo-1605276374102-dee2bb0b7748?w=1800&q=85",
+      src: photo("architecture"),
       alt: "Infinity pool at twilight with ocean beyond",
     },
     {
       room: "Wine Room",
-      src: "https://images.unsplash.com/photo-1600047509807-ba8f88d28fc1?w=1800&q=85",
+      src: photo("dining"),
       alt: "Temperature-controlled wine room cut into native stone",
     },
     {
       room: "Detail",
-      src: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1800&q=85",
+      src: photo("garden"),
       alt: "Board-formed concrete and cedar cladding detail",
     },
   ],
@@ -132,57 +134,57 @@ export const collection: Property[] = [
     images: [
       {
         room: "Exterior",
-        src: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1800&q=85",
+        src: photo("exteriorDusk"),
         alt: "Contemporary mountain home at dusk with warm interior glow",
       },
       {
         room: "Great Room",
-        src: "https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?w=1800&q=85",
+        src: photo("living"),
         alt: "Great room with exposed timber beams and stone fireplace",
       },
       {
         room: "Kitchen",
-        src: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1800&q=85",
+        src: photo("kitchen"),
         alt: "Kitchen with walnut cabinetry and mountain views",
       },
       {
         room: "Dining",
-        src: "https://images.unsplash.com/photo-1600573472591-ee6981f860e6?w=1800&q=85",
+        src: photo("dining"),
         alt: "Dining room with long table and alpine outlook",
       },
       {
         room: "Primary Suite",
-        src: "https://images.unsplash.com/photo-1600210492486-724fe641c679?w=1800&q=85",
+        src: photo("bedroom"),
         alt: "Primary suite with south-facing glass wall",
       },
       {
         room: "Primary Bath",
-        src: "https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=1800&q=85",
+        src: photo("bathroom"),
         alt: "Primary bath with soaking tub and heated stone floors",
       },
       {
         room: "Library",
-        src: "https://images.unsplash.com/photo-1600047509807-ba8f88d28fc1?w=1800&q=85",
+        src: photo("livingAlt"),
         alt: "Library with built-in shelving and leather seating",
       },
       {
         room: "Wine Cellar",
-        src: "https://images.unsplash.com/photo-1600210492493-0946911123ea?w=1800&q=85",
+        src: photo("architecture"),
         alt: "Stone wine cellar cut into the hillside",
       },
       {
         room: "Terrace",
-        src: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1800&q=85",
+        src: photo("garden"),
         alt: "Heated terrace with views to Independence Pass",
       },
       {
         room: "Spa Pavilion",
-        src: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1800&q=85",
+        src: photo("terrace"),
         alt: "Indoor pool and spa pavilion with timber ceiling",
       },
       {
         room: "Guest House",
-        src: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1800&q=85",
+        src: photo("exteriorClassic"),
         alt: "Guest house exterior with separate entry",
       },
     ],
@@ -215,52 +217,52 @@ export const collection: Property[] = [
     images: [
       {
         room: "Façade",
-        src: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1800&q=85",
+        src: photo("exteriorClassic"),
         alt: "Classic limestone row house exterior with mature landscaping",
       },
       {
         room: "Entry",
-        src: "https://images.unsplash.com/photo-1600047509807-ba8f88d28fc1?w=1800&q=85",
+        src: photo("architecture"),
         alt: "Entry hall with original millwork and stair",
       },
       {
         room: "Living Room",
-        src: "https://images.unsplash.com/photo-1600210492486-724fe641c679?w=1800&q=85",
+        src: photo("living"),
         alt: "Living room with restored plaster walls and fireplace",
       },
       {
         room: "Kitchen",
-        src: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1800&q=85",
+        src: photo("kitchen"),
         alt: "Kitchen with Calacatta marble and unlacquered brass",
       },
       {
         room: "Dining Room",
-        src: "https://images.unsplash.com/photo-1600573472591-ee6981f860e6?w=1800&q=85",
+        src: photo("dining"),
         alt: "Formal dining room with original millwork",
       },
       {
         room: "Primary Suite",
-        src: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1800&q=85",
+        src: photo("bedroom"),
         alt: "Primary bedroom with garden views",
       },
       {
         room: "Primary Bath",
-        src: "https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=1800&q=85",
+        src: photo("bathroom"),
         alt: "Primary bath with zellige tile and freestanding nickel tub",
       },
       {
         room: "Study",
-        src: "https://images.unsplash.com/photo-1600210492493-0946911123ea?w=1800&q=85",
+        src: photo("livingAlt"),
         alt: "Study with built-in bookcases and garden window",
       },
       {
         room: "Garden",
-        src: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1800&q=85",
+        src: photo("garden"),
         alt: "Rear garden with mature boxwood and bluestone paths",
       },
       {
         room: "Media Room",
-        src: "https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?w=1800&q=85",
+        src: photo("terrace"),
         alt: "Lower-level media room with acoustic paneling",
       },
     ],
@@ -293,57 +295,57 @@ export const collection: Property[] = [
     images: [
       {
         room: "Exterior",
-        src: "https://images.unsplash.com/photo-1605276374102-dee2bb0b7748?w=1800&q=85",
+        src: photo("architecture"),
         alt: "Mediterranean villa with courtyard and palm trees",
       },
       {
         room: "Courtyard",
-        src: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1800&q=85",
+        src: photo("garden"),
         alt: "Central courtyard anchored by a mature banyan",
       },
       {
         room: "Living Room",
-        src: "https://images.unsplash.com/photo-1600210492493-0946911123ea?w=1800&q=85",
+        src: photo("livingAlt"),
         alt: "Living pavilion opening to the garden",
       },
       {
         room: "Kitchen",
-        src: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1800&q=85",
+        src: photo("kitchen"),
         alt: "Kitchen with limestone counters and steel-framed windows",
       },
       {
         room: "Primary Suite",
-        src: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1800&q=85",
+        src: photo("bedroom"),
         alt: "Primary suite with garden outlook",
       },
       {
         room: "Primary Bath",
-        src: "https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=1800&q=85",
+        src: photo("bathroom"),
         alt: "Primary bath with hand-plastered walls and natural light",
       },
       {
         room: "Pool Terrace",
-        src: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1800&q=85",
+        src: photo("terrace"),
         alt: "Pool terrace with limestone paving and reflecting plane",
       },
       {
         room: "Summer Kitchen",
-        src: "https://images.unsplash.com/photo-1600573472591-ee6981f860e6?w=1800&q=85",
+        src: photo("dining"),
         alt: "Outdoor summer kitchen and dining pavilion",
       },
       {
         room: "Guest Suite",
-        src: "https://images.unsplash.com/photo-1600210492486-724fe641c679?w=1800&q=85",
+        src: photo("living"),
         alt: "Guest suite with courtyard views",
       },
       {
         room: "Garden",
-        src: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1800&q=85",
+        src: photo("exteriorClassic"),
         alt: "Native plantings and shell-stone paths through the garden",
       },
       {
         room: "Detail",
-        src: "https://images.unsplash.com/photo-1600047509807-ba8f88d28fc1?w=1800&q=85",
+        src: photo("exteriorGlass"),
         alt: "Limestone floor and plaster wall material detail",
       },
     ],
@@ -376,47 +378,47 @@ export const collection: Property[] = [
     images: [
       {
         room: "Living Room",
-        src: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1800&q=85",
+        src: photo("bedroom"),
         alt: "Loft living space with timber columns and tall windows",
       },
       {
         room: "Kitchen",
-        src: "https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=1800&q=85",
+        src: photo("bathroom"),
         alt: "Poliform kitchen with marble island",
       },
       {
         room: "Dining",
-        src: "https://images.unsplash.com/photo-1600573472591-ee6981f860e6?w=1800&q=85",
+        src: photo("dining"),
         alt: "Dining area defined by a millwork volume",
       },
       {
         room: "Primary Suite",
-        src: "https://images.unsplash.com/photo-1600210492486-724fe641c679?w=1800&q=85",
+        src: photo("living"),
         alt: "Primary bedroom separated by full-height oak screens",
       },
       {
         room: "Primary Bath",
-        src: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1800&q=85",
+        src: photo("kitchen"),
         alt: "Primary bath with honed marble and brushed nickel",
       },
       {
         room: "Studio",
-        src: "https://images.unsplash.com/photo-1600210492493-0946911123ea?w=1800&q=85",
+        src: photo("livingAlt"),
         alt: "North-facing studio with fourteen-foot window wall",
       },
       {
         room: "Guest Room",
-        src: "https://images.unsplash.com/photo-1600047509807-ba8f88d28fc1?w=1800&q=85",
+        src: photo("architecture"),
         alt: "Guest room with cast-iron column and city views",
       },
       {
         room: "Entry",
-        src: "https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?w=1800&q=85",
+        src: photo("terrace"),
         alt: "Private keyed elevator entry into the full floor",
       },
       {
         room: "Detail",
-        src: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1800&q=85",
+        src: photo("garden"),
         alt: "Original cast-iron column and herringbone oak floor",
       },
     ],

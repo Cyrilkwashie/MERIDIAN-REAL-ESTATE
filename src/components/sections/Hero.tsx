@@ -4,9 +4,9 @@ import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import TextLink from "@/components/ui/TextLink";
+import { photo } from "@/lib/images";
 
-const HERO_IMAGE =
-  "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=2400&q=85";
+const HERO_IMAGE = photo("exteriorDusk", 2400);
 
 export default function Hero() {
   const containerRef = useRef<HTMLElement>(null);
