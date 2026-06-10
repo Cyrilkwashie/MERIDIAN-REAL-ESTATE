@@ -2,26 +2,38 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
   }
-}
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  body {
+    @apply bg-cream text-ink font-sans text-base leading-relaxed antialiased;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  ::selection {
+    @apply bg-accent/20 text-ink;
+  }
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+
+  .editorial-image {
+    @apply relative overflow-hidden;
+  }
+
+  /* next/image fill wraps the img in a span — target both */
+  .editorial-image img,
+  .editorial-image > span {
+    @apply transition-transform duration-[800ms] ease-editorial;
+  }
+
+  .editorial-image:hover img,
+  .editorial-image:hover > span {
+    @apply scale-[1.03];
   }
 }
